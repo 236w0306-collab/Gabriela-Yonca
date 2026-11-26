@@ -1,0 +1,251 @@
+---
+name: AgroMonitor Precision
+colors:
+  surface: '#fff8f5'
+  surface-dim: '#e2d8d2'
+  surface-bright: '#fff8f5'
+  surface-container-lowest: '#ffffff'
+  surface-container-low: '#fcf2eb'
+  surface-container: '#f6ece6'
+  surface-container-high: '#f0e6e0'
+  surface-container-highest: '#eae1da'
+  on-surface: '#1f1b17'
+  on-surface-variant: '#554336'
+  inverse-surface: '#342f2b'
+  inverse-on-surface: '#f9efe8'
+  outline: '#887364'
+  outline-variant: '#dbc2b0'
+  surface-tint: '#904d00'
+  primary: '#8d4b00'
+  on-primary: '#ffffff'
+  primary-container: '#b15f00'
+  on-primary-container: '#fffbff'
+  inverse-primary: '#ffb77d'
+  secondary: '#516530'
+  on-secondary: '#ffffff'
+  secondary-container: '#d1e8a6'
+  on-secondary-container: '#556934'
+  tertiary: '#82502e'
+  on-tertiary: '#ffffff'
+  tertiary-container: '#9f6843'
+  on-tertiary-container: '#fffbff'
+  error: '#ba1a1a'
+  on-error: '#ffffff'
+  error-container: '#ffdad6'
+  on-error-container: '#93000a'
+  primary-fixed: '#ffdcc3'
+  primary-fixed-dim: '#ffb77d'
+  on-primary-fixed: '#2f1500'
+  on-primary-fixed-variant: '#6e3900'
+  secondary-fixed: '#d4eba9'
+  secondary-fixed-dim: '#b8cf8f'
+  on-secondary-fixed: '#131f00'
+  on-secondary-fixed-variant: '#3a4d1b'
+  tertiary-fixed: '#ffdbc7'
+  tertiary-fixed-dim: '#fbb88e'
+  on-tertiary-fixed: '#311300'
+  on-tertiary-fixed-variant: '#693b1b'
+  background: '#fff8f5'
+  on-background: '#1f1b17'
+  surface-variant: '#eae1da'
+typography:
+  display-lg:
+    fontFamily: Newsreader
+    fontSize: 48px
+    fontWeight: '500'
+    lineHeight: 56px
+    letterSpacing: -0.02em
+  display-lg-mobile:
+    fontFamily: Newsreader
+    fontSize: 32px
+    fontWeight: '500'
+    lineHeight: 40px
+    letterSpacing: -0.015em
+  headline-lg:
+    fontFamily: Newsreader
+    fontSize: 36px
+    fontWeight: '500'
+    lineHeight: 44px
+    letterSpacing: -0.015em
+  headline-lg-mobile:
+    fontFamily: Newsreader
+    fontSize: 26px
+    fontWeight: '500'
+    lineHeight: 32px
+    letterSpacing: -0.01em
+  headline-md:
+    fontFamily: Newsreader
+    fontSize: 24px
+    fontWeight: '500'
+    lineHeight: 32px
+    letterSpacing: -0.01em
+  headline-sm:
+    fontFamily: Newsreader
+    fontSize: 20px
+    fontWeight: '500'
+    lineHeight: 28px
+  title-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 18px
+    fontWeight: '600'
+    lineHeight: 24px
+    letterSpacing: -0.01em
+  title-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '600'
+    lineHeight: 22px
+    letterSpacing: -0.005em
+  title-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '600'
+    lineHeight: 20px
+  body-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 16px
+    fontWeight: '400'
+    lineHeight: 24px
+  body-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '400'
+    lineHeight: 20px
+  body-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 12px
+    fontWeight: '400'
+    lineHeight: 16px
+  label-lg:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 14px
+    fontWeight: '500'
+    lineHeight: 20px
+    letterSpacing: 0.01em
+  label-md:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 12px
+    fontWeight: '500'
+    lineHeight: 16px
+    letterSpacing: 0.02em
+  label-sm:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 10px
+    fontWeight: '600'
+    lineHeight: 14px
+    letterSpacing: 0.04em
+  data-metric:
+    fontFamily: Plus Jakarta Sans
+    fontSize: 28px
+    fontWeight: '700'
+    lineHeight: 32px
+    letterSpacing: -0.02em
+rounded:
+  sm: 0.25rem
+  DEFAULT: 0.5rem
+  md: 0.75rem
+  lg: 1rem
+  xl: 1.5rem
+  full: 9999px
+spacing:
+  gutter: 1.5rem
+  gutter-sm: 1rem
+  margin: 2rem
+  margin-sm: 1rem
+  space-xs: 0.25rem
+  space-sm: 0.5rem
+  space-md: 1rem
+  space-lg: 1.5rem
+  space-xl: 2.5rem
+---
+
+## Brand & Style
+The design system reflects a grounded, forward-looking paradigm for high-precision agriculture and AI-assisted agronomic management. The interface bridges the tactility of cultivated earth with the clarity of predictive intelligence. 
+
+The emotional tone balances calm authority, organic warmth, and technological precision. Agronomists, farm operators, and technical project managers interact with dense field data, sensor telemetry, and automated incident triage. The interface avoids cold, clinical dashboard aesthetics in favor of a warm, luminous environment that feels human, sustainable, and clear under prolonged field or office use.
+
+The visual direction combines Modern Warm Minimalism with refined editorial accents:
+- **Atmospheric Warmth:** Soft cream and wheat-toned canvases replace harsh digital whites, reducing glare and eye strain.
+- **Editorial Typography:** High-contrast modern serif headlines lend dignity and deliberateness to crop cycles and farm management overviews.
+- **Tactile Softness:** Clean surfaces, gentle tonal transitions, micro-borders, and diffused ambient depth avoid rigid brutality while preserving information hierarchy.
+
+## Colors
+The color architecture draws from the golden harvest cycle, fertile soils, and olive foliage.
+
+### Palette Architecture
+- **Primary (Pastel Amber & Harvest Ochre):** `#D97706` operates as the functional anchor for primary actions, focus indicators, and key metric emphases. Paired with `#FBBF24` for active accents, `#F59E0B` for vibrant callouts, and `#FEF3C7` for low-intensity interactive fills and alerts.
+- **Secondary (Subtle Olive Leaf):** `#5A6E38` grounds the operational context in plant health and field geography, providing an organic counterpoint to amber alerts.
+- **Tertiary (Warm Loam Earth):** `#8C5835` introduces structural depth for secondary metrics, timeline milestones, and root-level categorizations.
+- **Warm Neutral Canvas & Text:** Background surfaces rely on calibrated cream tones (`#FDFBF7` for root canvas, `#F8F4EC` for primary containers, `#F1EADF` for subtle section divides). Text contrasts transition from deep charcoal umber (`#23201D` for headlines and high-emphasis data) down to soft stone (`#78716C` for captions, secondary markers, and structural borders).
+
+### Status Tones (Incident & Lifecycle Badges)
+Status indicators leverage muted, soft-tinted backgrounds paired with deep, legible text to prevent alert fatigue:
+- **Pendiente (Pending / Needs Review):** Tint `#FEF3C7`, Text `#92400E`, Border `#FDE68A`
+- **En Proceso (In Progress / AI Analyzing):** Tint `#EFF6FF`, Text `#1E40AF`, Border `#BFDBFE`
+- **Resuelto (Resolved / Field Cleared):** Tint `#ECFDF5`, Text `#065F46`, Border `#A7F3D0`
+- **Crítico (Severe Field Anomaly):** Tint `#FEF2F2`, Text `#991B1B`, Border `#FECACA`
+
+## Typography
+The pairing establishes an intentional contrast between narrative context and computational precision.
+
+- **Newsreader (Headlines & Editorial Milestones):** Evokes the authoritative editorial qualities of modern display serifs (such as Rhoza One). Used selectively on major dashboard view titles, parcel registry cards, and narrative AI diagnostics summaries.
+- **Plus Jakarta Sans (Interface, Telemetry & Controls):** Delivers clean geometry, generous counter spaces, and high legibility across dense data tables, sensor streams, map keys, and status chips.
+- **Data Metric Level:** Tabular numbers (`tnum`) must be enforced on numerical KPIs, coordinates, hectarage calculations, and sensor charts to prevent layout shift during real-time updates.
+
+## Layout & Spacing
+The layout follows a fluid 12-column grid system designed to support telemetry panels, GIS map overlays, and incident lists without clutter.
+
+### Breakpoint Strategy
+- **Desktop (≥ 1280px):** 12 columns, 24px (`1.5rem`) gutters, 32px (`2rem`) outer canvas margins. Multi-column incident triage boards and dual-pane views (map left, project details right).
+- **Tablet (768px – 1279px):** 8 columns, 16px (`1rem`) gutters, 24px (`1.5rem`) margins. Incident triage shifts to tabbed segments; inspection cards flow into 2-column modules.
+- **Mobile (< 768px):** 4 columns, 16px (`1rem`) gutters, 16px (`1rem`) margins. Single-column stacks with fixed bottom task controls for one-handed field operation.
+
+### Spatial Rhythm
+Internal component rhythm adheres strictly to an 8pt base grid (with a 4pt half-step for inline badges and dense metric tables). Card padding standardizes on `space-lg` (24px) for desktop analytics modules and `space-md` (16px) for compact listing rows.
+
+## Elevation & Depth
+Depth is created through low-contrast tonal stepping and warm, diffused ambient shadows rather than stark drop-shadows.
+
+### Surface Tiers
+- **Tier 0 (Root Field Canvas):** `#FDFBF7` — The broad, open workspace.
+- **Tier 1 (Cards & Data Surfaces):** `#FFFFFF` with an ultralight perimeter border (`rgba(120, 113, 108, 0.12)`).
+- **Tier 2 (Floating Trays & Modals):** `#FFFFFF` elevated over an ambient shadow tinted with warm umber: `0 8px 30px rgba(68, 56, 44, 0.06), 0 1px 3px rgba(68, 56, 44, 0.04)`.
+- **Tier 3 (Active Focus & AI Insight Drawers):** `#FAF6EF` layered with a crisp 1px amber-tinted border (`#FDE68A`) to distinguish machine-generated insights from standard field data.
+
+Elevated elements never cast gray shadows; the cast always inherits a tiny fraction of earthy warmth (`#44382C`) to preserve harmony with the cream background.
+
+## Shapes
+Roundedness level `2` sets a friendly, modern baseline:
+- **Base Components (Inputs, Buttons, Badges):** 8px (`0.5rem`) border radius gives tactile confidence and modern polish.
+- **Containers & Metric Cards (`rounded-lg`):** 16px (`1rem`) border radius, framing visual plots and project summaries softly.
+- **Modals, Floating Insight Trays & Overlays (`rounded-xl`):** 24px (`1.5rem`) radius to reinforce layering separation above the root grid.
+- **Status Badges & Avatar Pips:** Fully pill-shaped (`9999px`) to emphasize distinct status tokenization against rectangular card boundaries.
+
+## Components
+
+### Buttons
+- **Primary:** Filled `#D97706` with white text (`#FFFFFF`), subtle hover transition to `#B45309`. 8px border radius, 40px height for standard touch targets, font weight 600.
+- **Secondary:** Surface tint `#FEF3C7` with `#92400E` label. No border; hover shifts to `#FDE68A`.
+- **Outline / Ghost:** 1px border `#E7E0D3`, transparent background, `#23201D` text. Hover brings a soft surface tint of `#F8F4EC`.
+
+### Badges & Status Chips
+Pill-shaped containers (`rounded-full`), 24px height, uppercase tracking `0.04em`, 11px font size with a solid 6px status dot indicator:
+- **Pendiente:** `#FEF3C7` surface, `#92400E` text, `#F59E0B` indicator dot.
+- **En Proceso:** `#EFF6FF` surface, `#1E40AF` text, `#3B82F6` indicator dot (animated pulse when AI is computing diagnostics).
+- **Resuelto:** `#ECFDF5` surface, `#065F46` text, `#10B981` indicator dot.
+
+### Cards & Project Tiles
+White background surfaces bound by a 1px border (`#EFECE6`), 16px radius, and resting `Tier 1` elevation. Hover states lift smoothly via a 2px vertical translate and ambient glow enhancement (`0 10px 24px rgba(68, 56, 44, 0.08)`). Top card borders feature an optional 3px category-coded accent strip (Amber for Operations, Olive for Crops/Soil, Loam for Assets).
+
+### Input Fields & Search Bars
+- **Default:** Clean `#FFFFFF` fill, 1px border `#DDD6CE`, 8px corner radius. Placeholder in `#A8A29E`.
+- **Focus:** 1.5px border `#D97706` with a soft 3px box-shadow halo in `rgba(217, 119, 6, 0.15)`.
+
+### AI Diagnostic Insight Module
+Dedicated component for automated crop health alerts:
+- **Surface:** Subtle gradient from `#FFFDF7` to `#FEF9EC`.
+- **Border:** 1px `#FDE68A` with an amber sparkle icon badge.
+- **Action Strip:** Inline quick actions (e.g., "Generar Orden de Trabajo", "Descartar Incidencia") styled with compact secondary and ghost buttons.
+
+### Lists & Data Grids
+Alternating rows retain transparency against the container, separating with 1px border-bottom (`#F1EADF`). Row hover triggers `#FBF9F4` fill. Numerical values utilize monospace or tabular tracking for precise cross-row comparisons.

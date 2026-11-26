@@ -1,0 +1,6 @@
+{
+  "name": "AgroMonitor Precision",
+  "description": "Plataforma agronómica de precisión para gestión de reportes de campo, monitoreo de parcelas y triaje inteligente de incidencias con IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
